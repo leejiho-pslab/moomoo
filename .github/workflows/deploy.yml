@@ -1,10 +1,12 @@
 name: deploy
 on:
-  schedule:
-    - cron: '0 21 * * *'
+  # 2026-12-28 프로젝트 종료 — 자동 재배포 중지(사이트는 마지막 배포본 그대로 유지된다).
+  # 다시 켜려면 아래 schedule / push 주석을 해제한다.
+  # schedule:
+  #   - cron: '0 21 * * *'
   workflow_dispatch:
-  push:
-    branches: [main]
+  # push:
+  #   branches: [main]
 permissions:
   contents: read
   pages: write

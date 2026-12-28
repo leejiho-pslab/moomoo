@@ -1,8 +1,10 @@
 name: media-automation
 # 무인 공장: 매일 드라이브 "원본" 폴더의 새 영상을 편집·썸네일 → "완성본" 폴더에 저장
 on:
-  schedule:
-    - cron: '0 21 * * *'   # 매일 06:00 KST
+  # 2026-12-28 프로젝트 종료 — 자동 예약 중지.
+  # 다시 켜려면 아래 schedule 주석을 해제한다.
+  # schedule:
+  #   - cron: '0 21 * * *'   # 매일 06:00 KST
   workflow_dispatch:        # 수동 실행 버튼
 
 permissions:

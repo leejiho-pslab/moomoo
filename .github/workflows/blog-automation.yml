@@ -1,9 +1,11 @@
 name: blog-automation
 # 네이버+구글 블로그: 일요일 차주 기획 / 매일 그날 원고 자동 생성 → 저장소에 저장(다운로드)
 on:
-  schedule:
-    - cron: '0 20 * * 0'    # 일요일 05:00 KST → 차주 기획
-    - cron: '30 21 * * *'   # 매일 06:30 KST → 그날 원고
+  # 2026-12-28 프로젝트 종료 — 자동 예약 중지(원고 생성이 매일 API 비용을 쓰던 경로).
+  # 다시 켜려면 아래 schedule 주석을 해제한다.
+  # schedule:
+  #   - cron: '0 20 * * 0'    # 일요일 05:00 KST → 차주 기획
+  #   - cron: '30 21 * * *'   # 매일 06:30 KST → 그날 원고
   workflow_dispatch:
     inputs:
       task:
